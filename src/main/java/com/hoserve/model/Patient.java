@@ -5,7 +5,7 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import javax.persistence.*;
-import jakarta.validation.constraints.*;
+import javax.validation.constraints.*;
 import java.time.LocalDateTime;
 
 /**

@@ -9,32 +9,14 @@ import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 
 import java.util.Arrays;
 
-/**
- * HoServe Application - Sistem Manajemen Klinik
- * Spring Boot REST API Backend dengan Spring Security dan H2 Database
- * Integrated dengan JavaFX Desktop Client
- */
 @SpringBootApplication
 public class HoServeApplication {
 
     public static void main(String[] args) {
-        // Jika argument mengandung "api-only", jalankan mode backend only
-        if (args.length > 0 && args[0].equals("api-only")) {
-            SpringApplication.run(HoServeApplication.class, args);
-            System.out.println("🏥 HoServe API Server started successfully!");
-            System.out.println("📍 Server running at http://localhost:8080");
-            System.out.println("🔐 Default credentials: user/user123 or admin/admin123");
-        } else {
-            // Normal mode: jalankan JavaFX desktop client
-            SpringApplication.run(HoServeApplication.class, args);
-            System.out.println("🏥 HoServe Application started successfully!");
-        }
+        System.out.println("Memulai HoServe Application via JavaFX...");
+        javafx.application.Application.launch(JavaFXApplication.class, args);
     }
 
-    /**
-     * Configure CORS untuk allow JavaFX Desktop Client
-     * dan request dari frontend lainnya
-     */
     @Bean
     public CorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration configuration = new CorsConfiguration();

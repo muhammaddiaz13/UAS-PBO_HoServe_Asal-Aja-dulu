@@ -13,7 +13,7 @@ import javafx.geometry.Pos;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.scene.control.*;
-import javafx.scene.layout.HBox;
+import javafx.scene.layout.*;
 import javafx.stage.Stage;
 import lombok.extern.slf4j.Slf4j;
 
@@ -22,11 +22,7 @@ import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Optional;
 
-/**
- * PatientDashboardController - Controller untuk UI JavaFX Dashboard
- * Menangani semua interaksi user dengan patient management system
- * Menerapkan Polymorphism dengan multiple event handlers
- */
+
 @Slf4j
 public class PatientDashboardController {
 
@@ -43,9 +39,7 @@ public class PatientDashboardController {
     @FXML private Label statusLabel;
     @FXML private Label totalPatientLabel;
 
-    /**
-     * Initialize - dipanggil otomatis saat FXML loaded
-     */
+    
     @FXML
     public void initialize() {
         try {

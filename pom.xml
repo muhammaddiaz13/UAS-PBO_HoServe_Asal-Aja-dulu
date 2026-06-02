@@ -56,18 +56,6 @@
             <optional>true</optional>
         </dependency>
 
-        <!-- Jakarta Validation API (Validation Framework) -->
-        <dependency>
-            <groupId>jakarta.validation</groupId>
-            <artifactId>jakarta.validation-api</artifactId>
-            <version>3.0.0</version>
-        </dependency>
-
-        <!-- Hibernate Validator (Jakarta Validation Implementation) -->
-        <dependency>
-            <groupId>org.hibernate.validator</groupId>
-            <artifactId>hibernate-validator</artifactId>
-        </dependency>
 
         <!-- Spring Boot Test Starter (Unit & Integration Testing) -->
         <dependency>
