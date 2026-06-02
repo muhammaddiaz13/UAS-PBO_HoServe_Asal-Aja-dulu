@@ -3,7 +3,7 @@
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
-<?import org.kordamp.bootstrapfx.scene.layout.AnchorPaneOp?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
 
 <BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
             fx:controller="com.hoserve.javafx.PatientDashboardController"
@@ -92,11 +92,6 @@
                             <cellValueFactory>
                                 <PropertyValueFactory property="status"/>
                             </cellValueFactory>
-                        </TableColumn>
-                        <TableColumn text="Aksi" prefWidth="150">
-                            <cellFactory>
-                                <TableCellCallback/>
-                            </cellFactory>
                         </TableColumn>
                     </columns>
                 </TableView>
